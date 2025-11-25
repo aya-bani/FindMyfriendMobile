@@ -1,10 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+
+    <!-- Soft beige accent -->
+    <color name="purple_200">#F3E9DD</color>
+
+    <!-- Medium warm brown (primary) -->
+    <color name="purple_500">#A47148</color>
+
+    <!-- Deep elegant brown (darker variant) -->
+    <color name="purple_700">#6B4F3A</color>
+
+    <!-- Light mint-beige for highlights -->
+    <color name="teal_200">#E7DCC4</color>
+
+    <!-- Dark olive-brown secondary -->
+    <color name="teal_700">#5A4632</color>
+
+    <!-- Modern dark neutral -->
+    <color name="black">#1E1C19</color>
+
+    <!-- Clean warm white -->
+    <color name="white">#FAF7F2</color>
+    <color name="background_light">#FCF8F2</color>  <!-- Soft off-white / beige -->
+
 </resources>

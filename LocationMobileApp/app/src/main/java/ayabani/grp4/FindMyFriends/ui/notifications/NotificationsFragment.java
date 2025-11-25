@@ -1,4 +1,4 @@
-package benAmeurHaroun.grp4.FindMyFriends.ui.notifications;
+package ayabani.grp4.FindMyFriends.ui.notifications;
 
 import android.os.AsyncTask;
 import android.os.Bundle;
@@ -18,9 +18,9 @@ import org.json.JSONObject;
 
 import java.util.HashMap;
 
-import benAmeurHaroun.grp4.FindMyFriends.JSONParser;
-import benAmeurHaroun.grp4.FindMyFriends.config;
-import benAmeurHaroun.grp4.FindMyFriends.databinding.FragmentNotificationsBinding;
+import ayabani.grp4.FindMyFriends.JSONParser;
+import ayabani.grp4.FindMyFriends.config;
+import ayabani.grp4.FindMyFriends.databinding.FragmentNotificationsBinding;
 
 public class NotificationsFragment extends Fragment {
 

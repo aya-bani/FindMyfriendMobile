@@ -1,4 +1,4 @@
-package benAmeurHaroun.grp4.FindMyFriends.ui.dashboard;
+package ayabani.grp4.FindMyFriends.ui.dashboard;
 
 import android.os.Bundle;
 import android.telephony.SmsManager;
@@ -9,8 +9,8 @@ import android.view.ViewGroup;
 import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
 
-import benAmeurHaroun.grp4.FindMyFriends.Constants;
-import benAmeurHaroun.grp4.FindMyFriends.databinding.FragmentDashboardBinding;
+import ayabani.grp4.FindMyFriends.Constants;
+import ayabani.grp4.FindMyFriends.databinding.FragmentDashboardBinding;
 
 public class DashboardFragment extends Fragment {
 

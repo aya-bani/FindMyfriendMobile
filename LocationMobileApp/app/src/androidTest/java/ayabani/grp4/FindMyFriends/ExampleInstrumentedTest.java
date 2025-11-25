@@ -1,4 +1,4 @@
-package benAmeurHaroun.grp4.FindMyFriends;
+package ayabani.grp4.FindMyFriends;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("benAmeurHaroun.grp4.FindMyFriends", appContext.getPackageName());
+        assertEquals("ayabani.grp4.FindMyFriends", appContext.getPackageName());
     }
 }

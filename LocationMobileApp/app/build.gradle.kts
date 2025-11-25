@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "benAmeurHaroun.grp4.FindMyFriends"
+    namespace = "ayabani.grp4.FindMyFriends"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "benAmeurHaroun.grp4.FindMyFriends"
+        applicationId = "ayabani.grp4.FindMyFriends"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

@@ -1,4 +1,4 @@
-package benAmeurHaroun.grp4.FindMyFriends.ui.home;
+package ayabani.grp4.FindMyFriends.ui.home;
 
 import android.app.AlertDialog;
 import android.os.Bundle;
@@ -23,10 +23,10 @@ import java.util.ArrayList;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-import benAmeurHaroun.grp4.FindMyFriends.JSONParser;
-import benAmeurHaroun.grp4.FindMyFriends.Position;
-import benAmeurHaroun.grp4.FindMyFriends.config;
-import benAmeurHaroun.grp4.FindMyFriends.databinding.FragmentHomeBinding;
+import ayabani.grp4.FindMyFriends.JSONParser;
+import ayabani.grp4.FindMyFriends.Position;
+import ayabani.grp4.FindMyFriends.config;
+import ayabani.grp4.FindMyFriends.databinding.FragmentHomeBinding;
 
 public class HomeFragment extends Fragment {
 

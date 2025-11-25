@@ -1,4 +1,4 @@
-package benAmeurHaroun.grp4.FindMyFriends;
+package ayabani.grp4.FindMyFriends;
 
 public class Position {
     int idPosition;

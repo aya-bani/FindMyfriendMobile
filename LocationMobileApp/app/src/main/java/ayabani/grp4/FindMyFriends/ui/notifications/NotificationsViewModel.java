@@ -1,4 +1,4 @@
-package benAmeurHaroun.grp4.FindMyFriends.ui.notifications;
+package ayabani.grp4.FindMyFriends.ui.notifications;
 
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;

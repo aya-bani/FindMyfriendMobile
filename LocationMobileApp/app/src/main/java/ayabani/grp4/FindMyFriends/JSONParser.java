@@ -1,4 +1,4 @@
-package benAmeurHaroun.grp4.FindMyFriends;
+package ayabani.grp4.FindMyFriends;
 
 import android.util.Log;
 import org.json.JSONException;

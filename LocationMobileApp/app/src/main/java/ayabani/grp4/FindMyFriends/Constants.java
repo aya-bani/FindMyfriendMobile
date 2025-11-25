@@ -1,4 +1,4 @@
-package benAmeurHaroun.grp4.FindMyFriends;
+package ayabani.grp4.FindMyFriends;
 
 public class Constants {
     public static String REQUEST_SMS_LOCATION = "FindMyFriends: Envoyer moi votre position";

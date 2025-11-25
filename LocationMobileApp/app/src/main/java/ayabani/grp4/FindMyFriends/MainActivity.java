@@ -1,4 +1,4 @@
-package benAmeurHaroun.grp4.FindMyFriends;
+package ayabani.grp4.FindMyFriends;
 
 import android.Manifest;
 import android.content.pm.PackageManager;
@@ -16,8 +16,8 @@ import androidx.navigation.Navigation;
 import androidx.navigation.ui.AppBarConfiguration;
 import androidx.navigation.ui.NavigationUI;
 
-import benAmeurHaroun.grp4.FindMyFriends.R;
-import benAmeurHaroun.grp4.FindMyFriends.databinding.ActivityMainBinding;
+import ayabani.grp4.FindMyFriends.R;
+import ayabani.grp4.FindMyFriends.databinding.ActivityMainBinding;
 
 public class MainActivity extends AppCompatActivity {
 
